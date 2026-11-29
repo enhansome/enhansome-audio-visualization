@@ -43,7 +43,7 @@
             "open_issues": 23,
             "owner": "jameshball",
             "repo": "osci-render",
-            "stars": 744,
+            "stars": 745,
             "topics": [
               "audio",
               "audio-plugin",
@@ -196,7 +196,7 @@
                 "open_issues": 0,
                 "owner": "geoffmyers",
                 "repo": "multitrack-audio-visualizer",
-                "stars": 7,
+                "stars": 8,
                 "topics": [
                   "audio",
                   "canvas",
@@ -235,7 +235,7 @@
             "open_issues": 141,
             "owner": "mudcube",
             "repo": "MIDI.js",
-            "stars": 3925,
+            "stars": 3926,
             "topics": []
           },
           "first_seen": "2026-08-29T02:28:16.321Z"
@@ -280,7 +280,7 @@
             "open_issues": 71,
             "owner": "meyda",
             "repo": "meyda",
-            "stars": 1673,
+            "stars": 1672,
             "topics": [
               "audio-features",
               "feature-extraction",
@@ -592,10 +592,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-27T13:44:56Z",
-            "open_issues": 464,
+            "open_issues": 469,
             "owner": "pixijs",
             "repo": "pixijs",
-            "stars": 48928,
+            "stars": 48938,
             "topics": [
               "canvas",
               "canvas2d",
@@ -627,10 +627,10 @@
             "language": "C",
             "license": "MIT",
             "last_commit": "2026-11-11T21:53:20Z",
-            "open_issues": 13,
+            "open_issues": 14,
             "owner": "karlstav",
             "repo": "cava",
-            "stars": 6563,
+            "stars": 6562,
             "topics": [
               "alsa",
               "audio-visualizer",
@@ -797,7 +797,7 @@
             "open_issues": 7,
             "owner": "spite",
             "repo": "WebAudioExtension",
-            "stars": 194,
+            "stars": 193,
             "topics": []
           },
           "first_seen": "2026-08-29T02:28:16.321Z"
@@ -837,7 +837,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:13:50.034Z",
+    "last_updated": "2026-11-29T00:50:48.484Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list about Audio Visualization.",
@@ -849,7 +849,7 @@
       "open_issues": 33,
       "owner": "willianjusten",
       "repo": "awesome-audio-visualization",
-      "stars": 5120,
+      "stars": 5119,
       "topics": []
     },
     "original_repository_sha": "feabb60432a5a5f3a5714428705a3848138608eb",
