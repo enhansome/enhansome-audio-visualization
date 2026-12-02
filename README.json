@@ -43,7 +43,7 @@
             "open_issues": 23,
             "owner": "jameshball",
             "repo": "osci-render",
-            "stars": 745,
+            "stars": 746,
             "topics": [
               "audio",
               "audio-plugin",
@@ -280,7 +280,7 @@
             "open_issues": 71,
             "owner": "meyda",
             "repo": "meyda",
-            "stars": 1673,
+            "stars": 1674,
             "topics": [
               "audio-features",
               "feature-extraction",
@@ -591,11 +591,11 @@
             "id": 7741856,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T08:57:25Z",
-            "open_issues": 479,
+            "last_commit": "2026-12-01T22:40:10Z",
+            "open_issues": 483,
             "owner": "pixijs",
             "repo": "pixijs",
-            "stars": 48965,
+            "stars": 48984,
             "topics": [
               "canvas",
               "canvas2d",
@@ -630,7 +630,7 @@
             "open_issues": 9,
             "owner": "karlstav",
             "repo": "cava",
-            "stars": 6568,
+            "stars": 6570,
             "topics": [
               "alsa",
               "audio-visualizer",
@@ -712,7 +712,7 @@
             "open_issues": 6,
             "owner": "wizgrav",
             "repo": "clubber",
-            "stars": 376,
+            "stars": 377,
             "topics": [
               "audio",
               "band",
@@ -837,7 +837,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:06:45.051Z",
+    "last_updated": "2026-12-02T15:48:33.936Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list about Audio Visualization.",
@@ -846,7 +846,7 @@
       "language": "Shell",
       "license": null,
       "last_commit": "2026-08-13T14:34:10Z",
-      "open_issues": 36,
+      "open_issues": 38,
       "owner": "willianjusten",
       "repo": "awesome-audio-visualization",
       "stars": 5121,
