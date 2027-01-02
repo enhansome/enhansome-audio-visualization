@@ -12,7 +12,7 @@
 * [Check the logo in action](http://www.shiz.co/aav/)
 * [Contributing Guide](Contributing.md)
 
-[![Travis Build](https://travis-ci.org/willianjusten/awesome-audio-visualization.svg?branch=master)](https://travis-ci.org/willianjusten/awesome-audio-visualization) [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 546,389 | 🐛 102 | 📅 2026-09-02
+[![Travis Build](https://travis-ci.org/willianjusten/awesome-audio-visualization.svg?branch=master)](https://travis-ci.org/willianjusten/awesome-audio-visualization) [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 562,599 | 🐛 101 | 📅 2026-09-02
 
 ## Table of Contents
 
@@ -45,21 +45,21 @@
 * [Music Radar](http://www.musicradar.com/news/tech/free-music-samples-download-loops-hits-and-multis-627820)
 * [How to Make Electronic Music Freebies](http://howtomakeelectronicmusic.com/category/freebies)
 * [Motion Sound](http://motionsound.io/)
-* [Cava](https://github.com/karlstav/cava#latency-notes) ⭐ 6,570 | 🐛 9 | 🌐 C | 📅 2026-11-11 - A cross-platform terminal visualizer.
+* [Cava](https://github.com/karlstav/cava#latency-notes) ⭐ 6,626 | 🐛 9 | 🌐 C | 📅 2027-01-01 - A cross-platform terminal visualizer.
 
 ## Experiments
 
-* [p5.js Audio Visualizer](https://amandayehh.github.io/audio-visualizer/) - A powerful, beat- and amplitude-responsive audio visualizer created with [p5.sound](https://github.com/processing/p5.js-sound) ⭐ 913 | 🐛 194 | 🌐 JavaScript | 📅 2025-09-05, on an HTML5 Canvas by Amanda Yeh.
+* [p5.js Audio Visualizer](https://amandayehh.github.io/audio-visualizer/) - A powerful, beat- and amplitude-responsive audio visualizer created with [p5.sound](https://github.com/processing/p5.js-sound) ⭐ 912 | 🐛 194 | 🌐 JavaScript | 📅 2025-09-05, on an HTML5 Canvas by Amanda Yeh.
 
-* [osci-render](https://github.com/jameshball/osci-render) ⭐ 746 | 🐛 23 | 🌐 C++ | 📅 2026-10-26 - Software for making music by visualising objects, images, and Blender scenes on an oscilloscope using audio.
+* [osci-render](https://github.com/jameshball/osci-render) ⭐ 756 | 🐛 23 | 🌐 C++ | 📅 2026-12-31 - Software for making music by visualising objects, images, and Blender scenes on an oscilloscope using audio.
 
-* [YouTube Musical Spectrum](https://github.com/mfcc64/youtube-musical-spectrum) ⭐ 198 | 🐛 11 | 🌐 JavaScript | 📅 2026-11-01 - A browser extension that offers audio visualization on your YouTube page with nice musical notes.
+* [YouTube Musical Spectrum](https://github.com/mfcc64/youtube-musical-spectrum) ⭐ 197 | 🐛 11 | 🌐 JavaScript | 📅 2026-11-01 - A browser extension that offers audio visualization on your YouTube page with nice musical notes.
 
 * [Audio Visualizer](https://github.com/Teoxoy/audio-visualizer) ⚠️ Archived - An interesting web audio visualizer built with Pixi.js.
 
 * [VR Ondes Martenot](https://github.com/elifer5000/vr-ondes-martenot) ⭐ 6 | 🐛 0 | 🌐 JavaScript | 📅 2024-05-03 - A playable rendition of the Ondes Martenot in Virtual Reality.
 
-* [Master Pro Audio Analyzer Suite](https://github.com/varunmaurya-git/Master-Pro-Audio-Analyzer) ⭐ 0 | 🐛 0 | 🌐 HTML | 📅 2026-08-22 - 100% private, client-side Web Audio analyzer with 8192-FFT Spectrogram, RTA, and Phase Scope.
+* [Master Pro Audio Analyzer Suite](https://github.com/varunmaurya-git/Master-Pro-Audio-Analyzer) ⭐ 4 | 🐛 0 | 🌐 HTML | 📅 2026-12-19 - 100% private, client-side Web Audio analyzer with 8192-FFT Spectrogram, RTA, and Phase Scope.
 
 * [Audible Visuals](https://soniaboller.github.io/audible-visuals/) - Collection of visualizers derived from the Archimedean spiral by Sonia Boller.
 
@@ -117,7 +117,7 @@
 
 * [Mmorph](http://mmorph.massivemusic.com/) - An adventure into new ways of delivering interactive music in the browser and beyond.
 
-* * [Multitrack Audio Visualizer](https://github.com/geoffmyers/multitrack-audio-visualizer) ⭐ 8 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-24 - A real-time audio/music visualizer that displays multi-track waveforms with customizable colors and can export high-quality MP4/H.265 videos.
+* * [Multitrack Audio Visualizer](https://github.com/geoffmyers/multitrack-audio-visualizer) ⭐ 8 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-30 - A real-time audio/music visualizer that displays multi-track waveforms with customizable colors and can export high-quality MP4/H.265 videos.
 
 * [Loop Waveform Visualizer](https://airtightinteractive.com/demos/js/reactive/) - WebGL Visualizer for Screw Base by Beytah.
 
@@ -207,21 +207,21 @@
 
 ## Libraries Audio
 
-* [MIDI.js](https://github.com/mudcube/MIDI.js/) ⭐ 3,926 | 🐛 141 | 🌐 JavaScript | 📅 2024-06-16 - Making life easy to create a MIDI-app on the web.
-* [audiowaveform](https://github.com/bbc/audiowaveform) ⭐ 2,176 | 🐛 43 | 🌐 C++ | 📅 2025-08-24 - C++ program to generate waveform data and render waveform images from audio files.
-* [meyda](https://github.com/meyda/meyda) ⭐ 1,674 | 🐛 71 | 🌐 TypeScript | 📅 2024-07-15 - Audio feature extraction for JavaScript.
-* [Beep.js](https://github.com/stewdio/beep.js) ⭐ 1,371 | 🐛 3 | 🌐 JavaScript | 📅 2015-05-10 - A JavaScript toolkit for building browser-based synthesizers.
-* [p5.sound](https://github.com/processing/p5.js-sound) ⭐ 913 | 🐛 194 | 🌐 JavaScript | 📅 2025-09-05 - Brings the Processing approach to Web Audio and p5.js.
-* [standardized-audio-context](https://github.com/chrisguttandin/standardized-audio-context) ⭐ 782 | 🐛 15 | 🌐 JavaScript | 📅 2026-09-01 - A cross-browser implementation of the AudioContext which aims to closely follow the standard.
+* [MIDI.js](https://github.com/mudcube/MIDI.js/) ⭐ 3,928 | 🐛 141 | 🌐 JavaScript | 📅 2024-06-16 - Making life easy to create a MIDI-app on the web.
+* [audiowaveform](https://github.com/bbc/audiowaveform) ⭐ 2,188 | 🐛 43 | 🌐 C++ | 📅 2025-08-24 - C++ program to generate waveform data and render waveform images from audio files.
+* [meyda](https://github.com/meyda/meyda) ⭐ 1,675 | 🐛 71 | 🌐 TypeScript | 📅 2024-07-15 - Audio feature extraction for JavaScript.
+* [Beep.js](https://github.com/stewdio/beep.js) ⭐ 1,372 | 🐛 3 | 🌐 JavaScript | 📅 2015-05-10 - A JavaScript toolkit for building browser-based synthesizers.
+* [p5.sound](https://github.com/processing/p5.js-sound) ⭐ 912 | 🐛 194 | 🌐 JavaScript | 📅 2025-09-05 - Brings the Processing approach to Web Audio and p5.js.
+* [standardized-audio-context](https://github.com/chrisguttandin/standardized-audio-context) ⭐ 784 | 🐛 15 | 🌐 JavaScript | 📅 2026-09-01 - A cross-browser implementation of the AudioContext which aims to closely follow the standard.
 * [web-audio-beat-detector](https://github.com/chrisguttandin/web-audio-beat-detector) ⭐ 683 | 🐛 4 | 🌐 JavaScript | 📅 2026-08-30 - A beat detection utility which is using the Web Audio API.
-* [ThreeAudio.js](https://github.com/unconed/ThreeAudio.js) ⭐ 542 | 🐛 3 | 🌐 JavaScript | 📅 2015-10-17 - Helps you create music visualizations in Three.js or tQuery.
+* [ThreeAudio.js](https://github.com/unconed/ThreeAudio.js) ⭐ 543 | 🐛 3 | 🌐 JavaScript | 📅 2015-10-17 - Helps you create music visualizations in Three.js or tQuery.
 * [wav](https://github.com/go-audio/wav) ⚠️ Archived - Battle tested Wav decoder/encoder
-* [web-audio-player](https://github.com/Jam3/web-audio-player) ⭐ 241 | 🐛 15 | 🌐 JavaScript | 📅 2020-04-13 - A cross-browser Web Audio player.
+* [web-audio-player](https://github.com/Jam3/web-audio-player) ⭐ 242 | 🐛 15 | 🌐 JavaScript | 📅 2020-04-13 - A cross-browser Web Audio player.
 * [audio](https://github.com/go-audio/audio) ⚠️ Archived - Generic Go package designed to define a common interface to analyze and/or process audio data
-* [web-audio-analyser](https://github.com/hughsk/web-audio-analyser) ⭐ 219 | 🐛 5 | 🌐 JavaScript | 📅 2020-07-30 - A thin wrapper around the Web Audio API that takes an <audio> element and gives you its waveform/frequency data in return.
-* [Octavian](https://github.com/stevekinney/octavian) ⭐ 183 | 🐛 1 | 🌐 TypeScript | 📅 2026-09-16 - Utilities for reasoning about musical notes, frequencies, and intervals
-* [audio-render](https://github.com/audio-lab/render) ⭐ 43 | 🐛 1 | 🌐 JavaScript | 📅 2015-11-10 - A pass-through audio stream, providing structure for rendering stream audio data.
-* [web-media-playback](https://github.com/hughsk/web-media-playback) ⭐ 8 | 🐛 0 | 🌐 JavaScript | 📅 2015-11-28 - Retrieve playback and buffering information about audio or video playing in the browser.
+* [web-audio-analyser](https://github.com/hughsk/web-audio-analyser) ⭐ 221 | 🐛 5 | 🌐 JavaScript | 📅 2020-07-30 - A thin wrapper around the Web Audio API that takes an <audio> element and gives you its waveform/frequency data in return.
+* [Octavian](https://github.com/stevekinney/octavian) ⭐ 184 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-31 - Utilities for reasoning about musical notes, frequencies, and intervals
+* [audio-render](https://github.com/audio-lab/render) ⭐ 44 | 🐛 1 | 🌐 JavaScript | 📅 2015-11-10 - A pass-through audio stream, providing structure for rendering stream audio data.
+* [web-media-playback](https://github.com/hughsk/web-media-playback) ⭐ 9 | 🐛 0 | 🌐 JavaScript | 📅 2015-11-28 - Retrieve playback and buffering information about audio or video playing in the browser.
 * [Pizzicato.js](https://alemangui.github.io/pizzicato/) - Simplify the way you create and manipulate sounds via the Web Audio API.
 * [Beeplay.js](https://watilde.github.io/beeplay/) - Write a song In JavaScript.
 * [Audiolet](https://www.jhtrnr.com/Audiolet/) - A JavaScript library for real-time audio synthesis and composition.
@@ -231,13 +231,13 @@
 
 ## Libraries Visualization
 
-* [Pixi.js](https://github.com/pixijs/pixi.js/) ⭐ 48,984 | 🐛 483 | 🌐 TypeScript | 📅 2026-12-01 - A fast lightweight 2D library that works across all devices. The Pixi renderer allows everyone to enjoy the power of hardware acceleration without prior knowledge of WebGL.
-* [Cava](https://github.com/karlstav/cava#latency-notes) ⭐ 6,570 | 🐛 9 | 🌐 C | 📅 2026-11-11 - A cross-platform terminal visualizer.
-* [Slang](https://github.com/kylestetz/slang) ⭐ 1,199 | 🐛 7 | 🌐 JavaScript | 📅 2020-03-15 - An audio programming language built in JS
+* [Pixi.js](https://github.com/pixijs/pixi.js/) ⭐ 49,422 | 🐛 598 | 🌐 TypeScript | 📅 2026-12-23 - A fast lightweight 2D library that works across all devices. The Pixi renderer allows everyone to enjoy the power of hardware acceleration without prior knowledge of WebGL.
+* [Cava](https://github.com/karlstav/cava#latency-notes) ⭐ 6,626 | 🐛 9 | 🌐 C | 📅 2027-01-01 - A cross-platform terminal visualizer.
+* [Slang](https://github.com/kylestetz/slang) ⭐ 1,198 | 🐛 7 | 🌐 JavaScript | 📅 2020-03-15 - An audio programming language built in JS
 * [Hylogen](https://github.com/sleexyz/hylogen) ⭐ 488 | 🐛 20 | 🌐 JavaScript | 📅 2024-01-15 - Purely functional language embedded in Haskell for expressive live coding of fragment shaders (with audio input).
-* [Clubber.js](https://github.com/wizgrav/clubber) ⭐ 377 | 🐛 6 | 🌐 JavaScript | 📅 2018-06-26 - Application of music theory in audio reactive visualizations.
-* [The Force](https://github.com/shawnlawson/The_Force) ⭐ 295 | 🐛 11 | 🌐 JavaScript | 📅 2024-11-28 - Live coded shader editing with audio input.
-* [Circular Audio Wave](https://github.com/kelvinau/circular-audio-wave) ⭐ 283 | 🐛 14 | 🌐 JavaScript | 📅 2024-05-18 - A JS library for audio visualization in circular wave using Web Audio API and ECharts
+* [Clubber.js](https://github.com/wizgrav/clubber) ⭐ 378 | 🐛 6 | 🌐 JavaScript | 📅 2018-06-26 - Application of music theory in audio reactive visualizations.
+* [The Force](https://github.com/shawnlawson/The_Force) ⭐ 296 | 🐛 11 | 🌐 JavaScript | 📅 2024-11-28 - Live coded shader editing with audio input.
+* [Circular Audio Wave](https://github.com/kelvinau/circular-audio-wave) ⭐ 282 | 🐛 14 | 🌐 JavaScript | 📅 2024-05-18 - A JS library for audio visualization in circular wave using Web Audio API and ECharts
 * [Web Audio Extension](https://github.com/spite/WebAudioExtension) ⭐ 193 | 🐛 7 | 🌐 JavaScript | 📅 2017-01-04 - A Chrome extension to play with Web Audio.
 * [wavebell](https://github.com/skylerlee/wavebell) ⭐ 51 | 🐛 4 | 🌐 JavaScript | 📅 2021-03-14 - A javascript voice recorder with realtime waveform, using web microphone
 * [p5.js](http://p5js.org/) - A JavaScript library for creating graphic and interactive experiences, based on the core principles of Processing.
@@ -336,4 +336,4 @@ To the extent possible under law, [Willian Justen](http://github.com/willianjust
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._

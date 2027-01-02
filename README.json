@@ -19,7 +19,7 @@
             "open_issues": 194,
             "owner": "processing",
             "repo": "p5.js-sound",
-            "stars": 913,
+            "stars": 912,
             "topics": [
               "audio",
               "sound"
@@ -39,11 +39,11 @@
             "id": 235408465,
             "language": "C++",
             "license": "GPL-3.0",
-            "last_commit": "2026-10-26T21:43:57Z",
+            "last_commit": "2026-12-31T06:59:33Z",
             "open_issues": 23,
             "owner": "jameshball",
             "repo": "osci-render",
-            "stars": 746,
+            "stars": 756,
             "topics": [
               "audio",
               "audio-plugin",
@@ -73,7 +73,7 @@
             "open_issues": 11,
             "owner": "mfcc64",
             "repo": "youtube-musical-spectrum",
-            "stars": 198,
+            "stars": 197,
             "topics": [
               "audio-visualizer",
               "browser-extension",
@@ -151,11 +151,11 @@
             "id": 1315357820,
             "language": "HTML",
             "license": "MIT",
-            "last_commit": "2026-08-22T18:21:25Z",
+            "last_commit": "2026-12-19T20:20:49Z",
             "open_issues": 0,
             "owner": "varunmaurya-git",
             "repo": "Master-Pro-Audio-Analyzer",
-            "stars": 0,
+            "stars": 4,
             "topics": [
               "audio-analyzer",
               "audio-engineering",
@@ -192,7 +192,7 @@
                 "id": 1126822752,
                 "language": "TypeScript",
                 "license": "GPL-3.0",
-                "last_commit": "2026-10-24T19:20:47Z",
+                "last_commit": "2026-12-30T17:33:51Z",
                 "open_issues": 0,
                 "owner": "geoffmyers",
                 "repo": "multitrack-audio-visualizer",
@@ -235,7 +235,7 @@
             "open_issues": 141,
             "owner": "mudcube",
             "repo": "MIDI.js",
-            "stars": 3926,
+            "stars": 3928,
             "topics": []
           },
           "first_seen": "2026-08-29T02:28:16.321Z"
@@ -256,7 +256,7 @@
             "open_issues": 43,
             "owner": "bbc",
             "repo": "audiowaveform",
-            "stars": 2176,
+            "stars": 2188,
             "topics": [
               "audio",
               "c-plus-plus"
@@ -280,7 +280,7 @@
             "open_issues": 71,
             "owner": "meyda",
             "repo": "meyda",
-            "stars": 1674,
+            "stars": 1675,
             "topics": [
               "audio-features",
               "feature-extraction",
@@ -310,7 +310,7 @@
             "open_issues": 3,
             "owner": "stewdio",
             "repo": "beep.js",
-            "stars": 1371,
+            "stars": 1372,
             "topics": [
               "audio",
               "beep",
@@ -340,7 +340,7 @@
             "open_issues": 194,
             "owner": "processing",
             "repo": "p5.js-sound",
-            "stars": 913,
+            "stars": 912,
             "topics": [
               "audio",
               "sound"
@@ -364,7 +364,7 @@
             "open_issues": 15,
             "owner": "chrisguttandin",
             "repo": "standardized-audio-context",
-            "stars": 782,
+            "stars": 784,
             "topics": [
               "audio",
               "audio-worklet",
@@ -412,7 +412,7 @@
             "open_issues": 3,
             "owner": "unconed",
             "repo": "ThreeAudio.js",
-            "stars": 542,
+            "stars": 543,
             "topics": []
           },
           "first_seen": "2026-08-29T02:28:16.321Z"
@@ -433,7 +433,7 @@
             "open_issues": 22,
             "owner": "go-audio",
             "repo": "wav",
-            "stars": 392,
+            "stars": 393,
             "topics": [
               "audio",
               "decoder",
@@ -460,7 +460,7 @@
             "open_issues": 15,
             "owner": "Experience-Monks",
             "repo": "web-audio-player",
-            "stars": 241,
+            "stars": 242,
             "topics": []
           },
           "first_seen": "2026-08-29T02:28:16.321Z"
@@ -505,7 +505,7 @@
             "open_issues": 5,
             "owner": "hughsk",
             "repo": "web-audio-analyser",
-            "stars": 219,
+            "stars": 221,
             "topics": []
           },
           "first_seen": "2026-08-29T02:28:16.321Z"
@@ -522,11 +522,11 @@
             "id": 34694161,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-09-16T16:21:16Z",
+            "last_commit": "2026-12-31T13:42:32Z",
             "open_issues": 1,
             "owner": "stevekinney",
             "repo": "octavian",
-            "stars": 183,
+            "stars": 184,
             "topics": []
           },
           "first_seen": "2026-08-29T02:28:16.321Z"
@@ -547,7 +547,7 @@
             "open_issues": 1,
             "owner": "scrapjs",
             "repo": "render",
-            "stars": 43,
+            "stars": 44,
             "topics": []
           },
           "first_seen": "2026-08-29T02:28:16.321Z"
@@ -568,7 +568,7 @@
             "open_issues": 0,
             "owner": "hughsk",
             "repo": "web-media-playback",
-            "stars": 8,
+            "stars": 9,
             "topics": []
           },
           "first_seen": "2026-08-29T02:28:16.321Z"
@@ -586,21 +586,22 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer.",
+            "description": "The HTML5 Creation Engine: Create beautiful games, apps and interactive digital content with the fastest WebGPU/WebGL engine.",
             "homepage": "http://pixijs.com",
             "id": 7741856,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T22:40:10Z",
-            "open_issues": 483,
+            "last_commit": "2026-12-23T20:35:37Z",
+            "open_issues": 598,
             "owner": "pixijs",
             "repo": "pixijs",
-            "stars": 48984,
+            "stars": 49422,
             "topics": [
               "canvas",
               "canvas2d",
               "data-visualization",
               "game",
+              "game-engine",
               "glsl",
               "javascript",
               "pixi",
@@ -609,7 +610,8 @@
               "rendering",
               "rendering-2d-graphics",
               "rendering-engine",
-              "webgl"
+              "webgl",
+              "webgpu"
             ]
           },
           "first_seen": "2026-08-29T02:28:16.321Z"
@@ -626,11 +628,11 @@
             "id": 17808949,
             "language": "C",
             "license": "MIT",
-            "last_commit": "2026-11-11T21:53:20Z",
+            "last_commit": "2027-01-01T15:20:28Z",
             "open_issues": 9,
             "owner": "karlstav",
             "repo": "cava",
-            "stars": 6570,
+            "stars": 6626,
             "topics": [
               "alsa",
               "audio-visualizer",
@@ -665,7 +667,7 @@
             "open_issues": 7,
             "owner": "kylestetz",
             "repo": "slang",
-            "stars": 1199,
+            "stars": 1198,
             "topics": [
               "audio",
               "javascript",
@@ -712,7 +714,7 @@
             "open_issues": 6,
             "owner": "wizgrav",
             "repo": "clubber",
-            "stars": 377,
+            "stars": 378,
             "topics": [
               "audio",
               "band",
@@ -747,7 +749,7 @@
             "open_issues": 11,
             "owner": "shawnlawson",
             "repo": "The_Force",
-            "stars": 295,
+            "stars": 296,
             "topics": []
           },
           "first_seen": "2026-08-29T02:28:16.321Z"
@@ -768,7 +770,7 @@
             "open_issues": 14,
             "owner": "kelvinau",
             "repo": "circular-audio-wave",
-            "stars": 283,
+            "stars": 282,
             "topics": [
               "audio-reactive",
               "canvas",
@@ -837,7 +839,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T15:48:33.936Z",
+    "last_updated": "2027-01-02T00:56:57.726Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list about Audio Visualization.",
@@ -846,10 +848,10 @@
       "language": "Shell",
       "license": null,
       "last_commit": "2026-08-13T14:34:10Z",
-      "open_issues": 38,
+      "open_issues": 53,
       "owner": "willianjusten",
       "repo": "awesome-audio-visualization",
-      "stars": 5121,
+      "stars": 5129,
       "topics": []
     },
     "original_repository_sha": "feabb60432a5a5f3a5714428705a3848138608eb",
